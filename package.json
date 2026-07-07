@@ -1,0 +1,18 @@
+{
+  "name": "test-2-dw",
+  "version": "1.0.0",
+  "description": "1. Desarrolle una API utilizando Node.js y GraphQL (Apollo Server).\r 2. Elija un caso de estudio libre, por ejemplo:\r   * Universidad\r   * Biblioteca\r   * Tienda\r   * Hospital\r   * Gimnasio\r   * Videojuegos\r   * Restaurante\r   * Entre otros\r 3. Diseñe al menos dos entidades relacionadas, por ejemplo:\r   * Estudiante – Curso\r   * Libro – Autor\r   * Cliente – Pedido\r   * Producto – Categoría\r 4. Implemente:\r   * Schema GraphQL.\r   * Resolvers.\r   * Fuente de datos (JSON, arreglos o base de datos).\r 5. La API deberá permitir consultar la información de forma flexible mediante GraphQL.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@apollo/server": "^5.5.1",
+    "graphql": "^16.14.2"
+  }
+}
